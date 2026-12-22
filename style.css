@@ -118,24 +118,24 @@ body {
     font-family: georgia;
 }
 #feed1 {
-     background-image: url(/images/black.jpg);
+     background-image: url(black.jpg);
     background-size: cover;
 
 }
 #feed2 {
-    background-image: url(/images/bmw.jpg);
+    background-image: url(bmw.jpg);
     background-size: cover;
 }
 #feed3 {
-    background-image: url(/images/cutey.jpg);
+    background-image: url(cutey.jpg);
     background-size: cover;
 } 
 #feed4 {
-    background-image: url(/images/BMW\ M5.jpg);
+    background-image: url(BMW\ M5.jpg);
     background-size: cover;
 } 
 #feed5 {
-    background-image: url(/images/dream.jpg);
+    background-image: url(dream.jpg);
     background-size: cover;
 } 
 .response {
