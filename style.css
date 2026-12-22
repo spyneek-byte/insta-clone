@@ -9,7 +9,7 @@ body {
     background-color: white;
 }
 .header {
-    background-color: darkgray;
+    background-color: white;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -93,7 +93,6 @@ body {
 .first-reel {
     display: flex;
     margin-top: 20px;
-    border: 1px solid;
     height: 75vh;
    }
 .user-name {
@@ -198,7 +197,7 @@ margin: 10px;
     bottom: 0;
     left: 50%;
     transform: translate(-50%);
-    background-color: darkgray;
+    background-color: white;
     padding: 15px;
     width: 100%;
     max-width: 450px;
